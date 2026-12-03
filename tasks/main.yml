@@ -31,6 +31,7 @@
         label: "{{ item.path }}"
         index_var: index
       when:
+        - item.fstype is defined
         - item.fstype != "swap"
         - not mount_requests_check.results[index].stat.exists
 
