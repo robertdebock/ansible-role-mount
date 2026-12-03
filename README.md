@@ -59,6 +59,7 @@ mount_default_group: root
 # You can define mounts as variables. All parameters for the `mount` module are
 # supported.
 
+# The fstype has to be one of: ext3, ext4, iso9660, nfs, none, swap, xfs, btrfs or cifs. The role checks this.
 # mount_requests:
 #   - path: /mnt/tmp
 #     src: /tmp
